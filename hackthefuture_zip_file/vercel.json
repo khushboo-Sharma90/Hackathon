@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/review",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/about",
+      "destination": "/index.html"
+    }
+  ]
+}
